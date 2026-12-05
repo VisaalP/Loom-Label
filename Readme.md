@@ -41,6 +41,15 @@ npm run dev
 
 Open the local URL printed by Vite in your terminal.
 
+## Deploy to Vercel
+
+1. Import the Git repository into Vercel.
+2. Set **Root Directory** to `frontend`.
+3. Use the Vite framework preset, with build command `npm run build` and output directory `dist`.
+4. Deploy. The `frontend/vercel.json` rewrite sends client-side routes back to the app, so direct links and page refreshes work.
+
+No environment variables are required for the current frontend demo. Authentication and shopping data remain in each visitor's browser; add a backend and production authentication before handling real accounts, payments, or orders.
+
 ## Available scripts
 
 Run these from the `frontend/` directory:
