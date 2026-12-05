@@ -1,0 +1,30 @@
+import { createContext } from "react";
+
+export const ShopContext = createContext({
+  products: [],
+  currency: "$",
+  delivery_fee: 10,
+  cartItems: [],
+  wishlist: [],
+  orders: [],
+  user: {
+    isLoggedIn: false,
+    name: "",
+    email: "",
+  },
+  cartCount: 0,
+  cartAmount: 0,
+  wishlistCount: 0,
+  appliedCoupon: { code: "", discount: 0 },
+  addToCart: () => {},
+  updateQuantity: () => {},
+  removeFromCart: () => {},
+  toggleWishlist: () => {},
+  clearCart: () => {},
+  applyCoupon: () => ({ valid: false, message: "" }),
+  clearCoupon: () => {},
+  addOrder: () => {},
+  registerUser: async () => ({ success: false, message: "" }),
+  loginUser: async () => ({ success: false, message: "" }),
+  logoutUser: () => {},
+});

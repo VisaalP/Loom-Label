@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&display=swap');
+
+@import "tailwindcss";
+
+
+a.active hr{
+    display:block;
+}
+
+*{
+        box-sizing: border-box;
+        font-family: "Outfit", sans-serif;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: #1f2937;
+    background: #f8fafc;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+.prata-regular {
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+@media (max-width:640px){
+    a.active{
+        background-color: black;
+        color:white;
+    }
+}
+
+.chatbot-launcher {
+    min-width: 4rem;
+    min-height: 4rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+}
+
+.chatbot-launcher-mark {
+    display: flex;
+    width: 1.5rem;
+    height: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    line-height: 1;
+}
